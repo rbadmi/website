@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Raghuram Badmi | Research Officer</title>
+  <style>
+    :root {
+      --primary: #1a5f4a;
+      --primary-light: #2d8a6e;
+      --accent: #e8f5e9;
+      --text: #2c3e50;
+      --muted: #5a6c7d;
+      --bg: #fafbfc;
+      --card: #ffffff;
+      --border: #e1e8ed;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: white;
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; font-weight: 700; }
+    header p.tagline { font-size: 1.25rem; opacity: 0.95; margin-bottom: 1rem; }
+    .contact-links { display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; }
+    .contact-links a { color: white; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.4); }
+    .contact-links a:hover { border-bottom-color: white; }
+    nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav ul { display: flex; list-style: none; justify-content: center; gap: 1.5rem; padding: 0.75rem; flex-wrap: wrap; }
+    nav a { color: var(--primary); text-decoration: none; font-weight: 500; }
+    nav a:hover { color: var(--primary-light); }
+    main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    section { margin-bottom: 3rem; }
+    h2 {
+      color: var(--primary);
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--accent);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+    }
+    .stat .number { font-size: 1.75rem; font-weight: 700; color: var(--primary); }
+    .stat .label { font-size: 0.85rem; color: var(--muted); }
+    .timeline { position: relative; padding-left: 1.5rem; }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--primary-light);
+    }
+    .timeline-item { margin-bottom: 1.5rem; position: relative; }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -1.65rem;
+      top: 0.4rem;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--primary);
+    }
+    .timeline-item h3 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+    .timeline-item .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.25rem; }
+    ul { padding-left: 1.25rem; margin: 0.5rem 0; }
+    li { margin-bottom: 0.35rem; }
+    .pub-list { font-size: 0.92rem; }
+    .pub-list li { margin-bottom: 0.6rem; }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      nav ul { gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dr. Raghuram Badmi</h1>
+    <p class="tagline">Plant Science Researcher · University College Cork</p>
+    <div class="contact-links">
+      <span>Cork, Ireland</span>
+      <a href="mailto:rbadmi@ucc.ie">rbadmi@ucc.ie</a>
+      <a href="tel:+353899743591">+353 899 743 591</a>
+      <a href="https://scholar.google.com/citations?user=WO3y8k0AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/raghuram-badmi-a1581927/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#research">Research & Impact</a></li>
+      <li><a href="#outreach">Outreach</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>I am a plant scientist specialising in molecular plant-pathogen interactions, defence priming, secondary metabolism, and biotechnology applications in crop improvement. My work spans gene editing, transcriptomics, and sustainable agriculture, with a focus on strawberry defence against fungal pathogens and biomass traits in woody plants.</p>
+      <p style="margin-top: 1rem;">Currently a Marie Skłodowska-Curie / Career-FIT PLUS Fellow at University College Cork, I bring experience from research roles in India, the USA, Norway, and Sweden. I am committed to open science, mentoring the next generation of researchers, and science communication with the public and policymakers.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>PhD in Biology</h3>
+          <p class="meta">Jawaharlal Nehru University, India · 2009 – 2014</p>
+        </div>
+        <div class="timeline-item">
+          <h3>MSc (Distinction, equivalent to Magna Cum Laude)</h3>
+          <p class="meta">Gulbarga University, India · 2007 – 2009</p>
+        </div>
+        <div class="timeline-item">
+          <h3>BSc (University Rank 7)</h3>
+          <p class="meta">Gulbarga University, India · 2004 – 2007</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Research Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Marie Skłodowska-Curie & Career-FIT PLUS Fellow</h3>
+          <p class="meta">University College Cork, Ireland · 2021 – present</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Postdoctoral Researcher</h3>
+          <p class="meta">Umeå Plant Science Centre (UPSC), Sweden · 2019 – 2021</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Postdoctoral Researcher</h3>
+          <p class="meta">Norwegian Institute of Bioeconomy Research, Norway · 2017 – 2019</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Postdoctoral Researcher</h3>
+          <p class="meta">Oak Ridge National Laboratory, USA · 2015 – 2017</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Research Associate III</h3>
+          <p class="meta">National Institute of Plant Genome Research, India · 2014 – 2015</p>
+        </div>
+        <div class="timeline-item">
+          <h3>PhD Researcher</h3>
+          <p class="meta">National Institute of Plant Genome Research, India · 2009 – 2014</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research & Impact</h2>
+      <div class="stats">
+        <div class="stat">
+          <div class="number">21</div>
+          <div class="label">Publications</div>
+        </div>
+        <div class="stat">
+          <div class="number">1,182+</div>
+          <div class="label">Citations</div>
+        </div>
+        <div class="stat">
+          <div class="number">10</div>
+          <div class="label">h-index</div>
+        </div>
+        <div class="stat">
+          <div class="number">€331k</div>
+          <div class="label">Funding acquired</div>
+        </div>
+      </div>
+      <p>Selected research themes include:</p>
+      <ul>
+        <li>Defence responses and priming in strawberry (<em>Fragaria vesca</em>) against <em>Botrytis cinerea</em></li>
+        <li>Secondary metabolites and their role in plant defence</li>
+        <li>miRNA biogenesis and MAP kinase signalling in rice and Arabidopsis</li>
+        <li>Biomass and cell-wall traits in <em>Populus</em> for bioenergy</li>
+        <li>Gene editing opportunities in hemp and agricultural crops</li>
+      </ul>
+      <p style="margin-top: 1rem;">Corresponding author on multiple papers. Peer-reviewed manuscripts on 30+ occasions (Web of Science ResearcherID: G-8497-2017).</p>
+      <p style="margin-top: 1rem;"><a href="https://scholar.google.com/citations?user=WO3y8k0AAAAJ&hl=en" target="_blank" rel="noopener">View full publication list on Google Scholar →</a></p>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching, Supervision & Mentoring</h2>
+      <ul>
+        <li>Teaching modules at UCC (PS4006, BL4006, BL1002, PS2001 practicals)</li>
+        <li>Co-supervisor of PhD, MSc, and BSc students</li>
+        <li>Supervised 26 students (BSc/MSc/PhD) and 8 technicians across career</li>
+        <li>Mentored 43 underprivileged students through FEA India (feaindia.org)</li>
+        <li>PG Certificate in Teaching and Learning (ongoing)</li>
+        <li>Lectureship Eligibility Certificate, UGC, Government of India (2010)</li>
+      </ul>
+    </section>
+
+    <section id="outreach">
+      <h2>Outreach & Science Communication</h2>
+      <ul>
+        <li>Appeared on RTE One’s <em>Eco Eye</em> “Food for Life” (January 2023)</li>
+        <li>Expert witness on CRISPR-Cas9 gene editing to the Oireachtas Joint Committee on Agriculture, Food and the Marine (March 2022, Leinster House, Dublin)</li>
+        <li>Organising committee member, Food Security Symposium, University College Cork (2022)</li>
+        <li>Researchers’ Grand Prix, Umeå (2020) – public talk on tree roots and soil fungi</li>
+        <li>Invited lectures on biofuels and bioenergy to undergraduate students in India</li>
+      </ul>
+    </section>
+
+    <section id="awards">
+      <h2>Awards, Fellowships & Funding</h2>
+      <ul>
+        <li>Marie Skłodowska-Curie Actions & Career-FIT PLUS Fellowship (2021–present)</li>
+        <li>Erasmus+ Staff Training Mobility Grant (2023)</li>
+        <li>School of BEES, UCC Staff Development Fund (2023)</li>
+        <li>Thomas Crawford Hayes Fund (co-PI, 2023–26)</li>
+        <li>Best Poster Award, Scandinavian Plant Physiology Society (2019)</li>
+        <li>Marie Skłodowska-Curie Actions Seal of Excellence (2019)</li>
+        <li>CSIR-JRF and DBT-JRF Fellowships (2010–2014)</li>
+        <li>Summer Research Fellowship, Government of India (2007)</li>
+      </ul>
+      <p style="margin-top: 1rem;">Total funding acquired: approximately €330,870.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Dr. Raghuram Badmi · Plant Science Researcher</p>
+    <p style="margin-top: 0.5rem;">Built as a static personal website</p>
+  </footer>
+</body>
+</html>
