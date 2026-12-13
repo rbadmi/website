@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outreach | Dr. Raghuram Badmi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Dr. Raghuram Badmi</h1>
+    <p class="tagline">Outreach & Science Communication</p>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">About</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="research.html">Research & Impact</a></li>
+      <li><a href="outreach.html" aria-current="page">Outreach</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Outreach & Science Communication</h2>
+
+      <article class="card">
+        <h3>Media and public engagement</h3>
+        <ul>
+          <li>Appeared on RTE One’s <em>Eco Eye</em> “Food for Life” (January 2023)</li>
+          <li>Researchers’ Grand Prix, Umeå (December 2020) – public talk on tree roots and soil fungi for general public and high-school students</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Policy and expert roles</h3>
+        <ul>
+          <li>Expert witness on CRISPR-Cas9 gene editing to the Oireachtas Joint Committee on Agriculture, Food and the Marine (March 2022, Leinster House, Dublin)</li>
+          <li>Member of the organising committee for the Food Security Symposium, University College Cork (June 2022)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Invited lectures and mentoring</h3>
+        <ul>
+          <li>Invited lectures on biofuels and bioenergy to undergraduate students in India (Ballari Institute of Technology and Management; Veerashaiva College)</li>
+          <li>Mentored 43 underprivileged students through FEA India (feaindia.org)</li>
+          <li>Teaching modules at UCC and co-supervision of PhD, MSc, and BSc students</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Dr. Raghuram Badmi · Research Officer</p>
+  </footer>
+
+  <a href="#" id="back-to-top" aria-label="Back to top">↑</a>
+  <script>
+    const btn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

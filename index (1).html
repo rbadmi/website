@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Raghuram Badmi | Research Officer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Dr. Raghuram Badmi</h1>
+    <p class="tagline">Research Officer · University College Cork</p>
+    <div class="contact-links">
+      <span>Cork, Ireland</span>
+      <a href="mailto:rbadmi@ucc.ie">rbadmi@ucc.ie</a>
+      <a href="https://scholar.google.com/citations?user=WO3y8k0AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/raghuram-badmi-phd-a1581927/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">About</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="research.html">Research & Impact</a></li>
+      <li><a href="outreach.html">Outreach</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>I am an experienced biologist passionate about employing my skills to solve real-world challenges in plant science, molecular biology, and sustainable agriculture.</p>
+      <p>Currently a Research Officer at <a href="https://www.ucc.ie/en/" target="_blank" rel="noopener">University College Cork</a>, I focus on sustainable food production, climate change, biochemistry, molecular biology, and bioinformatics. My work includes establishing functional CRISPR-Cas9/Cas12 genome editing platforms, analysing large RNA-seq datasets, student supervision, teaching, outreach, and grant writing.</p>
+      <p>I bring experience from research roles in India, the USA, Norway, and Sweden, and I am committed to open science, mentoring the next generation of researchers, and science communication with the public and policymakers.</p>
+    </section>
+
+    <section>
+      <h2>Key technical expertise</h2>
+      <ul>
+        <li>Protein expression and purification (heterologous systems, affinity chromatography, AKTA-FPLC)</li>
+        <li>Protein assays: SDS-PAGE, Native PAGE, western blotting, co-immunoprecipitation</li>
+        <li>Bioinformatics: RNA-seq data analysis using R, Python, and Linux</li>
+        <li>Molecular biology protocols, plant transformation, and tissue culture (including CRISPR-Cas9 in strawberry)</li>
+        <li>Microscopy (confocal systems) and instrumentation (qPCR, Bioanalyzer, Typhoon scanner, etc.)</li>
+        <li>Project management, scientific writing, peer review, and science communication</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <div class="stats">
+        <div class="stat">
+          <div class="number">21</div>
+          <div class="label">Publications</div>
+        </div>
+        <div class="stat">
+          <div class="number">1,182+</div>
+          <div class="label">Citations</div>
+        </div>
+        <div class="stat">
+          <div class="number">10</div>
+          <div class="label">h-index</div>
+        </div>
+        <div class="stat">
+          <div class="number">€331k</div>
+          <div class="label">Funding acquired</div>
+        </div>
+      </div>
+      <p><a href="research.html">View research & impact details →</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Dr. Raghuram Badmi · Research Officer</p>
+  </footer>
+
+  <a href="#" id="back-to-top" aria-label="Back to top">↑</a>
+  <script>
+    const btn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

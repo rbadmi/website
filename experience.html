@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience | Dr. Raghuram Badmi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Dr. Raghuram Badmi</h1>
+    <p class="tagline">Experience</p>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">About</a></li>
+      <li><a href="experience.html" aria-current="page">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="research.html">Research & Impact</a></li>
+      <li><a href="outreach.html">Outreach</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Professional Experience</h2>
+
+      <article class="card">
+        <h3>Research Officer</h3>
+        <p class="meta"><a href="https://www.ucc.ie/en/" target="_blank" rel="noopener">University College Cork</a> · Feb 2024 – Present · Cork, Ireland</p>
+        <p>Previously Marie Skłodowska-Curie Fellow and Career-FIT PLUS Fellow (Dec 2021 – Feb 2024).</p>
+        <p>In this role I undertake lab work, data processing of >1.5 terabytes of RNA-sequencing data, student supervision, outreach, teaching, and grant writing. I have successfully established a functional CRISPR-Cas9/Cas12 genome editing platform. Focus areas include sustainable food production, climate change, biochemistry, molecular biology, and bioinformatics.</p>
+      </article>
+
+      <article class="card">
+        <h3>Reviewer of scientific manuscripts</h3>
+        <p class="meta">Scientific publishing · May 2015 – Present</p>
+        <p>I have reviewed manuscripts on 30 occasions for nine journals including <em>Plant Biotechnology Journal</em>, <em>PLOS One</em>, <em>Bio-Protocol</em>, <em>Forest Pathology</em>, and <em>Plant Physiology and Biochemistry</em>. Detailed record available on Publons.</p>
+      </article>
+
+      <article class="card">
+        <h3>Erasmus+ Staff mobility</h3>
+        <p class="meta">Global Change Research Institute CAS – CzechGlobe · Aug 2023 · Brno, Czechia</p>
+        <p>Lyophilization, metabolite analysis (targeted and non-targeted), chloroform:methanol extraction of fatty acids, liquid nitrogen drying, hard derivatization, and sample loading for gas chromatography–mass spectrometry.</p>
+      </article>
+
+      <article class="card">
+        <h3>Postdoctoral Researcher</h3>
+        <p class="meta"><a href="https://www.upsc.se/" target="_blank" rel="noopener">Umeå Plant Science Centre (UPSC)</a> · Aug 2019 – Aug 2021 · Umeå, Sweden</p>
+        <p>Investigating molecular and cellular mechanisms behind root apex remodelling during ectomycorrhizal symbiosis in <em>Populus</em>.</p>
+        <ul>
+          <li>Nuclei isolation and INTACT protocol; RNA isolation from very small samples for gene expression and RNA-sequencing</li>
+          <li>Tissue-culture regeneration of plants for fungal co-culture</li>
+          <li>Ultramicrotome sectioning of roots with and without fungus</li>
+          <li>Planning and executing experiments, manuscript and proposal writing, RNA-seq analysis</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Postdoctoral Researcher</h3>
+        <p class="meta"><a href="https://www.nibio.no/en" target="_blank" rel="noopener">NIBIO – Norwegian Institute of Bioeconomy Research</a> · Apr 2017 – Aug 2019 · Ås, Norway</p>
+        <p>Defence priming for augmented crop resistance in strawberry. Managed two projects leading to 10 protocol optimisations, 2 publications, 8 oral presentations, and 4 poster presentations.</p>
+        <ul>
+          <li>Investigated priming chemicals against grey mould; discovered responses opposite to model plants</li>
+          <li>Optimised strawberry tissue culture, CRISPR/Cas9 transient transformation, and molecular protocols for polyphenol-rich tissues</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Postdoctoral Research Associate</h3>
+        <p class="meta"><a href="https://www.ornl.gov/" target="_blank" rel="noopener">Oak Ridge National Laboratory</a> · Mar 2015 – Jan 2017 · Oak Ridge, TN, USA</p>
+        <p>Molecular research on cell-wall formation and symbiotic interactions in <em>Populus</em>. Resulted in 3 optimised protocols, 2 publications, and multiple presentations.</p>
+        <ul>
+          <li>Interactions between HD-Zip family members, calmodulin-binding proteins, and NAC domain regulators</li>
+          <li>Inoculation of symbiotic bacteria and fungi to study effects on biomass and cell-wall biosynthesis</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Research Associate III & PhD Researcher</h3>
+        <p class="meta"><a href="https://nipgr.ac.in/nipgrv4/" target="_blank" rel="noopener">National Institute of Plant Genome Research (NIPGR)</a> · Jul 2009 – Mar 2015 · New Delhi, India</p>
+        <p><strong>Research Associate III</strong> (Aug 2014 – Mar 2015): Continued work on microRNA biogenesis, completing additional validations and publications.</p>
+        <p><strong>PhD Student</strong> (Jul 2009 – Aug 2014): Investigated molecular links between MAP kinase signalling and microRNA silencing pathways in rice. Optimised sensitive assays specifically for rice. Published 12 research papers, gave multiple presentations, and optimised 10 molecular biology protocols tailored for the crop.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Dr. Raghuram Badmi · Research Officer</p>
+  </footer>
+
+  <a href="#" id="back-to-top" aria-label="Back to top">↑</a>
+  <script>
+    const btn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

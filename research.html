@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research & Impact | Dr. Raghuram Badmi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Dr. Raghuram Badmi</h1>
+    <p class="tagline">Research & Impact</p>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">About</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="research.html" aria-current="page">Research & Impact</a></li>
+      <li><a href="outreach.html">Outreach</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Research & Impact</h2>
+      <div class="stats">
+        <div class="stat">
+          <div class="number">21</div>
+          <div class="label">Publications</div>
+        </div>
+        <div class="stat">
+          <div class="number">1,182+</div>
+          <div class="label">Citations</div>
+        </div>
+        <div class="stat">
+          <div class="number">10</div>
+          <div class="label">h-index</div>
+        </div>
+        <div class="stat">
+          <div class="number">€331k</div>
+          <div class="label">Funding acquired</div>
+        </div>
+      </div>
+      <p>Corresponding author on multiple papers. Peer-reviewed manuscripts on 30+ occasions (Web of Science ResearcherID: G-8497-2017).</p>
+      <p><a href="https://scholar.google.com/citations?user=WO3y8k0AAAAJ&hl=en" target="_blank" rel="noopener">View full publication list on Google Scholar →</a></p>
+    </section>
+
+    <section>
+      <h2>Selected research themes</h2>
+      <ul>
+        <li>Defence responses and priming in strawberry (<em>Fragaria vesca</em>) against <em>Botrytis cinerea</em></li>
+        <li>Secondary metabolites and their role in plant defence</li>
+        <li>miRNA biogenesis and MAP kinase signalling in rice and Arabidopsis</li>
+        <li>Biomass and cell-wall traits in <em>Populus</em> for bioenergy</li>
+        <li>Root apex remodelling during ectomycorrhizal symbiosis</li>
+        <li>Gene editing opportunities in hemp and agricultural crops (CRISPR-Cas9/Cas12 platforms)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Key technical expertise</h2>
+      <ul>
+        <li>Protein expression and purification (heterologous systems from bacteria and yeast; GST- and His-tagged; AKTA-FPLC with Resource-Q and Superdex-200)</li>
+        <li>Protein assays: SDS-PAGE, Native PAGE, western blotting, co-immunoprecipitation</li>
+        <li>Bioinformatics: RNA-seq / transcriptomics analysis using R, Python, and Linux</li>
+        <li>Plant transformation and tissue culture (strawberry CRISPR-Cas9, Arabidopsis floral-dip, transient systems in Populus, rice, strawberry, and tobacco)</li>
+        <li>Microscopy: Confocal (Zeiss LSM710/780/800/880, Leica TCS SP5)</li>
+        <li>Instrumentation: Qiacube, Bioanalyzer, qPCR, Qubit, Nanodrop, Typhoon scanner, etc.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Dr. Raghuram Badmi · Research Officer</p>
+  </footer>
+
+  <a href="#" id="back-to-top" aria-label="Back to top">↑</a>
+  <script>
+    const btn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
