@@ -1,13 +1,16 @@
 /* Shared styles for Raghuram Badmi personal site */
 :root {
-  --primary: #1a5f4a;
-  --primary-light: #2d8a6e;
-  --accent: #e8f5e9;
-  --text: #2c3e50;
+  --primary: #0d4f3c;
+  --primary-light: #1a7a5c;
+  --accent: #d4edda;
+  --accent-strong: #a8d5ba;
+  --text: #1e2a32;
   --muted: #5a6c7d;
-  --bg: #fafbfc;
+  --bg: #f7f9f8;
   --card: #ffffff;
-  --border: #e1e8ed;
+  --border: #dce5e0;
+  --header-gradient-start: #0a3d2e;
+  --header-gradient-end: #1a7a5c;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
@@ -17,7 +20,7 @@ body {
   background: var(--bg);
 }
 header.site-header {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  background: linear-gradient(135deg, var(--header-gradient-start) 0%, var(--header-gradient-end) 100%);
   color: white;
   padding: 3.5rem 1.5rem 2.5rem;
   text-align: center;
@@ -25,7 +28,7 @@ header.site-header {
 header.site-header h1 { font-size: 2.4rem; margin-bottom: 0.4rem; font-weight: 700; }
 header.site-header p.tagline { font-size: 1.2rem; opacity: 0.95; }
 .contact-links { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; }
-.contact-links a { color: white; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.4); }
+.contact-links a { color: white; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.45); }
 .contact-links a:hover { border-bottom-color: white; }
 
 nav.main-nav {
@@ -34,8 +37,9 @@ nav.main-nav {
   position: sticky;
   top: 0;
   z-index: 100;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
 }
-nav.main-nav ul { display: flex; list-style: none; justify-content: center; gap: 1.4rem; padding: 0.75rem; flex-wrap: wrap; }
+nav.main-nav ul { display: flex; list-style: none; justify-content: center; gap: 1.4rem; padding: 0.8rem; flex-wrap: wrap; }
 nav.main-nav a { color: var(--primary); text-decoration: none; font-weight: 500; }
 nav.main-nav a:hover, nav.main-nav a[aria-current="page"] { color: var(--primary-light); }
 
@@ -45,8 +49,8 @@ h2 {
   color: var(--primary);
   font-size: 1.7rem;
   margin-bottom: 1rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.45rem;
+  border-bottom: 3px solid var(--accent-strong);
 }
 h3 { font-size: 1.2rem; margin: 1.4rem 0 0.4rem; color: var(--primary); }
 .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 0.5rem; }
@@ -57,10 +61,28 @@ li { margin-bottom: 0.35rem; }
 .card {
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 1.25rem 1.4rem;
+  border-radius: 10px;
+  padding: 1.3rem 1.5rem;
   margin-bottom: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
 }
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+.stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.stat .number { font-size: 1.7rem; font-weight: 700; color: var(--primary); }
+.stat .label { font-size: 0.85rem; color: var(--muted); }
+
 .timeline { position: relative; padding-left: 1.5rem; margin: 1rem 0 1.5rem; }
 .timeline::before {
   content: "";
@@ -84,20 +106,6 @@ li { margin-bottom: 0.35rem; }
 }
 .timeline-item h3 { font-size: 1.05rem; margin: 0 0 0.2rem; }
 .timeline-item .meta { margin-bottom: 0; }
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-  gap: 1rem;
-  margin: 1.25rem 0;
-}
-.stat {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 1rem;
-  text-align: center;
-}
-.stat .number { font-size: 1.7rem; font-weight: 700; color: var(--primary); }
-.stat .label { font-size: 0.85rem; color: var(--muted); }
 
 footer.site-footer {
   text-align: center;
@@ -105,6 +113,7 @@ footer.site-footer {
   color: var(--muted);
   font-size: 0.9rem;
   border-top: 1px solid var(--border);
+  background: #f0f4f2;
 }
 
 /* Back to top button */
@@ -122,10 +131,10 @@ footer.site-footer {
   justify-content: center;
   text-decoration: none;
   font-size: 1.4rem;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.2s, visibility 0.2s;
+  transition: opacity 0.2s, visibility 0.2s, background 0.2s;
 }
 #back-to-top.visible { opacity: 1; visibility: visible; }
 #back-to-top:hover { background: var(--primary-light); }
