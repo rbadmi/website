@@ -61,7 +61,29 @@ li { margin-bottom: 0.35rem; }
   padding: 1.25rem 1.4rem;
   margin-bottom: 1.25rem;
 }
-.stats {
+.timeline { position: relative; padding-left: 1.5rem; margin: 1rem 0 1.5rem; }
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--primary-light);
+}
+.timeline-item { margin-bottom: 1.25rem; position: relative; }
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.65rem;
+  top: 0.45rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+.timeline-item h3 { font-size: 1.05rem; margin: 0 0 0.2rem; }
+.timeline-item .meta { margin-bottom: 0; }
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
   gap: 1rem;
