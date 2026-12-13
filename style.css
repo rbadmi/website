@@ -1,16 +1,19 @@
-/* Shared styles for Raghuram Badmi personal site */
+/* Shared styles for Raghuram Badmi personal site – more colour */
 :root {
   --primary: #0d4f3c;
   --primary-light: #1a7a5c;
   --accent: #d4edda;
-  --accent-strong: #a8d5ba;
+  --accent-strong: #7bc47f;
   --text: #1e2a32;
   --muted: #5a6c7d;
-  --bg: #f7f9f8;
+  --bg: #f4f8f6;
   --card: #ffffff;
   --border: #dce5e0;
-  --header-gradient-start: #0a3d2e;
-  --header-gradient-end: #1a7a5c;
+  --teal: #0e7490;
+  --gold: #b8860b;
+  --soft-blue: #e8f4f8;
+  --soft-green: #e8f5e9;
+  --soft-gold: #fdf6e3;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
@@ -20,7 +23,7 @@ body {
   background: var(--bg);
 }
 header.site-header {
-  background: linear-gradient(135deg, var(--header-gradient-start) 0%, var(--header-gradient-end) 100%);
+  background: linear-gradient(135deg, #0a3d2e 0%, #1a7a5c 50%, #0e7490 100%);
   color: white;
   padding: 3.5rem 1.5rem 2.5rem;
   text-align: center;
@@ -28,8 +31,8 @@ header.site-header {
 header.site-header h1 { font-size: 2.4rem; margin-bottom: 0.4rem; font-weight: 700; }
 header.site-header p.tagline { font-size: 1.2rem; opacity: 0.95; }
 .contact-links { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; }
-.contact-links a { color: white; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.45); }
-.contact-links a:hover { border-bottom-color: white; }
+.contact-links a { color: #e0f2f1; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.4); }
+.contact-links a:hover { border-bottom-color: white; color: white; }
 
 nav.main-nav {
   background: white;
@@ -37,11 +40,12 @@ nav.main-nav {
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
 }
 nav.main-nav ul { display: flex; list-style: none; justify-content: center; gap: 1.4rem; padding: 0.8rem; flex-wrap: wrap; }
 nav.main-nav a { color: var(--primary); text-decoration: none; font-weight: 500; }
-nav.main-nav a:hover, nav.main-nav a[aria-current="page"] { color: var(--primary-light); }
+nav.main-nav a:hover { color: var(--teal); }
+nav.main-nav a[aria-current="page"] { color: var(--primary-light); font-weight: 600; }
 
 main { max-width: 920px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
 section { margin-bottom: 2.5rem; }
@@ -61,11 +65,15 @@ li { margin-bottom: 0.35rem; }
 .card {
   background: var(--card);
   border: 1px solid var(--border);
+  border-left: 4px solid var(--primary-light);
   border-radius: 10px;
   padding: 1.3rem 1.5rem;
   margin-bottom: 1.25rem;
   box-shadow: 0 1px 3px rgba(0,0,0,0.04);
 }
+.card:nth-child(even) { border-left-color: var(--teal); }
+.card:nth-child(3n) { border-left-color: var(--gold); }
+
 .stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
@@ -73,13 +81,15 @@ li { margin-bottom: 0.35rem; }
   margin: 1.25rem 0;
 }
 .stat {
-  background: var(--card);
+  background: var(--soft-green);
   border: 1px solid var(--border);
   border-radius: 10px;
   padding: 1rem;
   text-align: center;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
 }
+.stat:nth-child(2) { background: var(--soft-blue); }
+.stat:nth-child(3) { background: var(--soft-gold); }
+.stat:nth-child(4) { background: #f0f4f8; }
 .stat .number { font-size: 1.7rem; font-weight: 700; color: var(--primary); }
 .stat .label { font-size: 0.85rem; color: var(--muted); }
 
@@ -91,7 +101,7 @@ li { margin-bottom: 0.35rem; }
   top: 0;
   bottom: 0;
   width: 2px;
-  background: var(--primary-light);
+  background: linear-gradient(to bottom, var(--primary-light), var(--teal));
 }
 .timeline-item { margin-bottom: 1.25rem; position: relative; }
 .timeline-item::before {
@@ -104,6 +114,8 @@ li { margin-bottom: 0.35rem; }
   border-radius: 50%;
   background: var(--primary);
 }
+.timeline-item:nth-child(even)::before { background: var(--teal); }
+.timeline-item:nth-child(3n)::before { background: var(--gold); }
 .timeline-item h3 { font-size: 1.05rem; margin: 0 0 0.2rem; }
 .timeline-item .meta { margin-bottom: 0; }
 
@@ -113,7 +125,7 @@ footer.site-footer {
   color: var(--muted);
   font-size: 0.9rem;
   border-top: 1px solid var(--border);
-  background: #f0f4f2;
+  background: #eef4f1;
 }
 
 /* Back to top button */
@@ -121,7 +133,7 @@ footer.site-footer {
   position: fixed;
   bottom: 1.5rem;
   right: 1.5rem;
-  background: var(--primary);
+  background: var(--teal);
   color: white;
   width: 44px;
   height: 44px;
@@ -137,7 +149,7 @@ footer.site-footer {
   transition: opacity 0.2s, visibility 0.2s, background 0.2s;
 }
 #back-to-top.visible { opacity: 1; visibility: visible; }
-#back-to-top:hover { background: var(--primary-light); }
+#back-to-top:hover { background: var(--primary); }
 
 @media (max-width: 600px) {
   header.site-header h1 { font-size: 1.9rem; }
