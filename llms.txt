@@ -1,0 +1,43 @@
+# Dr. Raghuram Badmi
+
+> Research Officer at University College Cork working on research funding, open science, and science communication. Former postdoctoral researcher in plant molecular biology with expertise in CRISPR genome editing, RNA-seq, defence priming, and plant–microbe interactions across institutions in India, USA, Norway, Sweden, and Ireland.
+
+I am a biologist focused on sustainability, education, and health. My work spans molecular biology, bioinformatics, grant writing, mentoring, and research support.
+
+## About
+
+- [Home](https://raghurambadmi.com/): Overview of background, current role, and research highlights
+- [Education](https://raghurambadmi.com/education.html): PhD in Plant Molecular Biology (NIPGR, India), MSc and BSc in Biotechnology, plus certifications
+- [Experience](https://raghurambadmi.com/experience.html): Career timeline from PhD researcher to Research Officer, including postdoctoral positions at Oak Ridge National Laboratory, NIBIO, Umeå Plant Science Centre, and UCC
+- [Research & Impact](https://raghurambadmi.com/research.html): Publications metrics, funding, technical expertise, and key research areas
+
+## Current Role
+
+- Research Officer, Office of the Vice President for Research and Innovation, University College Cork (2024–present): Supports national and international funding, open science, mentoring, and science communication
+
+## Research Focus
+
+- CRISPR-Cas9/Cas12 genome editing platforms
+- RNA-seq analysis and bioinformatics
+- Plant defence priming and secondary metabolites (especially in strawberry against Botrytis)
+- Plant–microbe interactions and ectomycorrhizal symbiosis
+- Cell-wall formation and biomass traits in Populus
+- miRNA biogenesis and MAP kinase signalling in rice
+
+## Metrics
+
+- 21 publications
+- 1,182+ citations
+- h-index: 10
+- €331k funding acquired
+- Peer reviewer for 30+ manuscripts across multiple journals
+
+## External Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/raghuram-badmi-a1581927/): Professional profile and network
+- [Google Scholar](https://scholar.google.com/citations?user=WO3y8k0AAAAJ&hl=en): Full publication list and citation metrics
+- [University College Cork](https://www.ucc.ie/en/): Institutional affiliation
+
+## Optional
+
+- [Blog](https://raghurambadmi.com/blog/): Research reflections, science communication, and career notes (if/when added)
